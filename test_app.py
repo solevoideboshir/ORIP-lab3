@@ -22,7 +22,6 @@ def test_predict_success():
         assert "prediction" in data
 
 def test_predict_validation_error():
-    # housing_median_age <= 0 вызовет ошибку валидации 422
     payload = {
         "longitude": -118.24,
         "latitude": 34.05,
